@@ -1,0 +1,49 @@
+---
+title: "ejercicio"
+author: "diego campos"
+date: "2026-12-19"
+output: html_document
+---
+## Ejercicio 1: temperatura
+```{r}
+temperaturas_c <- c(22, 25, 28, 30, 32)
+
+convertir_a_fahrenheit <- function(c) {
+  c * 9 / 5 + 32
+}
+
+clasificar_clima <- function(c) {
+  if (c >= 30) {
+    "Caluroso"
+  } else if (c >= 24) {
+    "Agradable"
+  } else {
+    "Fresco"
+  }
+}
+
+for (t in temperaturas_c) {
+  cat(t, "°C =", convertir_a_fahrenheit(t), "°F -", clasificar_clima(t), "\n")
+}
+```
+
+## Ejercicio 2: Promedio
+
+```{r}
+n1 <- 15
+n2 <- 18
+n3 <- 12
+promedio <- (n1 + n2 + n3) / 3
+cat("Promedio:", round(promedio, 2))
+```
+## Ejercicio 3: Estadísticas de un conjunto de notas
+
+```{r}
+notas <- c(15, 18, 12, 20, 16, 14)
+
+cat("Cantidad de notas:", length(notas), "\n")
+cat("Promedio:", round(mean(notas), 2), "\n")
+cat("Nota máxima:", max(notas), "\n")
+cat("Nota mínima:", min(notas), "\n")
+cat("Mediana:", median(notas), "\n")
+```
